@@ -118,6 +118,9 @@ backend/            Spring Boot API, JDBC ledger, Basic demo authentication
 contracts/          TreasuryFlow and MockUSD Solidity contracts
 chain/              Local chain, private signing bridge, EVM tests
 scripts/            Build and end-to-end demonstration
+hosted/             Live /app workspace, Worker API, D1 and R2
+docs/               API, threat model, verification and design notes
+tests/              Business API, workspace UI and landing tests
 compose.yaml        PostgreSQL + chain + backend + nginx UI
 .github/workflows/  Build, tests, Compose integration and process restart
 ```
