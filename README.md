@@ -176,9 +176,16 @@ Built a React, Spring Boot, PostgreSQL and Solidity supplier-payment prototype w
 
 Only add gas numbers and test counts from the checked verification report. No institutional endorsement is claimed.
 
-## Open the portable demo immediately
+## Build and open the portable demo
 
-The delivered ZIP includes **TreasuryFlow-demo.html**. Double-click it in Chrome or Edge. It is fully bundled, works offline, and uses simulated settlement with local browser persistence. The complete project does not require the hosted preview service. To regenerate the portable demo, run `npm run build`; it appears under `release/`.
+`release/TreasuryFlow-demo.html` is generated locally and is not committed in this repository. From the project root, run:
+
+```sh
+npm ci
+npm run build:demo
+```
+
+Then open `release/TreasuryFlow-demo.html` directly in Chrome or Edge. The file is fully bundled, works offline, and uses simulated settlement with local browser persistence. Opening it does not require the hosted preview service.
 
 ## Redesigned financial workspace
 
