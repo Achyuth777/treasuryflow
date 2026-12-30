@@ -1,16 +1,20 @@
 # TreasuryFlow
 
+[![Verify TreasuryFlow](https://github.com/Achyuth777/treasuryflow/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Achyuth777/treasuryflow/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 ### Programmable Corporate Payments
 
 An educational v1 of a supplier-payment workflow: request → approve → settle → reconcile.
 
 **React + TypeScript · Spring Boot 3 / Java 17 · PostgreSQL 16 · Solidity · local Ethereum (Ganache).**
 
+**Live demo:** [treasuryflows.vercel.app](https://treasuryflows.vercel.app) · **Company workspace:** [treasuryflows.vercel.app/app](https://treasuryflows.vercel.app/app)
+
 No real funds, personal information, KYC, bank connection, or JPMorgan integration. The hosted dashboard is an explicitly labelled, browser simulation saved on this device. The Docker project uses real EVM contracts and a persistent PostgreSQL ledger.
 
 ## Live company workspace
 
-Open `/app` on the hosted website to sign in with ChatGPT and create a company. The live workspace uses an authenticated server API, D1 structured storage and protected R2 PDF storage. It is separate from the synthetic browser demo and the local Spring Boot/PostgreSQL/EVM system.
+Open [`/app`](https://treasuryflows.vercel.app/app) on the hosted website to sign in with ChatGPT and create a company. The live workspace uses an authenticated server API, D1 structured storage and protected R2 PDF storage. It is separate from the synthetic browser demo and the local Spring Boot/PostgreSQL/EVM system.
 
 Working features: company workspaces, email-bound invitation links, role permissions, supplier creation/editing/archiving, invoice submissions and PDF attachments, independent approvals, rejection and revision, manual bank payment records, statement matching, in-app reminders, reports, exports and server-written audit history. Owners can revoke member access. No money is moved by the hosted workspace; no invitation email or bank connection is implied.
 
